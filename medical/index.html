@@ -1557,32 +1557,49 @@
                                             </div>
                                             <div class="col-sm-6 m-b30">
                                                 <div class="form-floating floating-underline input-light">
-                                                    <select name="dzOther[Services]" class="bs-select"
-                                                        data-style="form-control" title="Select Speciality">
-                                                        <option value="General Medicine & Diabetology">General Medicine
-                                                            & Diabetology</option>
-                                                        <option value="Neurology Services">Neurology Services</option>
-                                                        <option value="Paediatrics & Neonatology">Paediatrics &
-                                                            Neonatology</option>
-                                                        <option value="Gynaecology & Obstetrics">Gynaecology &
-                                                            Obstetrics</option>
-                                                        <option value="In-Vitro Fertilisation (IVF)">In-Vitro
-                                                            Fertilisation (IVF)</option>
-                                                        <option value="Physiotherapy & Rehabilitation">Physiotherapy &
-                                                            Rehabilitation</option>
-                                                        <option value="General & Laparoscopic Surgery">General &
-                                                            Laparoscopic Surgery</option>
-                                                        <option value="Orthopaedics & Joint Replacement">Orthopaedics &
-                                                            Joint Replacement</option>
-                                                        <option value="Neurosurgery & Spine Care">Neurosurgery & Spine
-                                                            Care</option>
-                                                        <option value="Plastic, Reconstructive & Cosmetic Surgery">
-                                                            Plastic, Reconstructive & Cosmetic Surgery</option>
-                                                        <option value="Urology & Andrology Services">Urology & Andrology
-                                                            Services</option>
-                                                        <option value="ENT (Ear, Nose & Throat)">ENT (Ear, Nose &
-                                                            Throat)</option>
+                                                    <select name="dzSpeciality" id="homeDzSpeciality" class="form-control text-white bg-transparent border-0 border-bottom rounded-0"
+                                                        style="padding-top: 24px; padding-bottom: 8px; height: 60px; cursor: pointer;" required>
+                                                        <option value="" class="text-dark" disabled selected>Select Department / Speciality *</option>
+                                                        <option value="General Medicine &amp; Diabetology" class="text-dark">General Medicine &amp; Diabetology</option>
+                                                        <option value="Neurology Services" class="text-dark">Neurology Services</option>
+                                                        <option value="Paediatrics &amp; Neonatology" class="text-dark">Paediatrics &amp; Neonatology</option>
+                                                        <option value="Gynaecology &amp; Obstetrics" class="text-dark">Gynaecology &amp; Obstetrics</option>
+                                                        <option value="In-Vitro Fertilisation (IVF)" class="text-dark">In-Vitro Fertilisation (IVF)</option>
+                                                        <option value="General &amp; Laparoscopic Surgery" class="text-dark">General &amp; Laparoscopic Surgery</option>
+                                                        <option value="Physiotherapy &amp; Rehabilitation" class="text-dark">Physiotherapy &amp; Rehabilitation</option>
+                                                        <option value="Orthopaedics &amp; Joint Replacement" class="text-dark">Orthopaedics &amp; Joint Replacement</option>
+                                                        <option value="Plastic, Reconstructive &amp; Cosmetic Surgery" class="text-dark">Plastic, Reconstructive &amp; Cosmetic Surgery</option>
+                                                        <option value="Urology &amp; Andrology Services" class="text-dark">Urology &amp; Andrology Services</option>
+                                                        <option value="ENT (Ear, Nose &amp; Throat)" class="text-dark">ENT (Ear, Nose &amp; Throat)</option>
+                                                        <option value="24/7 Emergency &amp; Critical Care" class="text-dark">24/7 Emergency &amp; Critical Care</option>
+                                                        <option value="Anaesthesiology &amp; Pain Management" class="text-dark">Anaesthesiology &amp; Pain Management</option>
+                                                        <option value="Radio-Diagnosis &amp; Imaging" class="text-dark">Radio-Diagnosis &amp; Imaging</option>
                                                     </select>
+                                                    <label for="homeDzSpeciality" style="color: rgba(255, 255, 255, 0.7); font-size: 13px; transform: translateY(-12px);">Department / Speciality *</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-12 m-b30">
+                                                <div class="form-floating floating-underline input-light">
+                                                    <select name="dzDoctor" id="homeDzDoctor" class="form-control text-white bg-transparent border-0 border-bottom rounded-0"
+                                                        style="padding-top: 24px; padding-bottom: 8px; height: 60px; cursor: pointer;">
+                                                        <option value="" class="text-dark" disabled selected>Choose Preferred Doctor (Optional)</option>
+                                                        <option value="Dr. Halesha B.R." class="text-dark">Dr. Halesha B.R. (Senior Consultant Physician, Diabetologist &amp; Intensivist)</option>
+                                                        <option value="Dr. Harsha" class="text-dark">Dr. Harsha (Senior Consultant Physician &amp; Diabetologist)</option>
+                                                        <option value="Dr. Vathsala" class="text-dark">Dr. Vathsala (Consultant Neurologist)</option>
+                                                        <option value="Dr. Adarsh A.M." class="text-dark">Dr. Adarsh A.M. (Consultant Pediatrician &amp; Neonatologist)</option>
+                                                        <option value="Dr. Prateeksha" class="text-dark">Dr. Prateeksha (Pediatrician &amp; Neonatologist)</option>
+                                                        <option value="Dr. Sridhara S.K." class="text-dark">Dr. Sridhara S.K. (Senior Consultant Obstetrician, Gynaecologist &amp; Laparoscopic Surgeon)</option>
+                                                        <option value="Dr. Impana" class="text-dark">Dr. Impana (Consultant Obstetrician, Gynaecologist &amp; Infertility Specialist)</option>
+                                                        <option value="Dr. Ishwa Prasad G.D." class="text-dark">Dr. Ishwa Prasad G.D. (Senior Consultant General &amp; Laparoscopic Surgeon)</option>
+                                                        <option value="Dr. Shourya H.S." class="text-dark">Dr. Shourya H.S. (Consultant Physiotherapist)</option>
+                                                        <option value="Dr. Ajith Kumar" class="text-dark">Dr. Ajith Kumar (Senior Consultant Orthopaedic Surgeon)</option>
+                                                        <option value="Dr. Subramanya B.R." class="text-dark">Dr. Subramanya B.R. (Plastic &amp; Reconstructive Surgeon)</option>
+                                                        <option value="Dr. Yathish" class="text-dark">Dr. Yathish (Consultant Urologist)</option>
+                                                        <option value="Dr. Satyanarayana R." class="text-dark">Dr. Satyanarayana R. (Senior Consultant ENT Specialist)</option>
+                                                        <option value="Dr. Rashmi H.D." class="text-dark">Dr. Rashmi H.D. (Consultant Anaesthesiologist)</option>
+                                                        <option value="Dr. Sachin T." class="text-dark">Dr. Sachin T. (Consultant Radiologist)</option>
+                                                    </select>
+                                                    <label for="homeDzDoctor" style="color: rgba(255, 255, 255, 0.7); font-size: 13px; transform: translateY(-12px);">Preferred Doctor (Optional)</label>
                                                 </div>
                                             </div>
                                             <div class="col-sm-12 m-b30">
@@ -2128,6 +2145,113 @@
     <script src="../assets/js/dz.carousel.js"></script>
     <script src="../assets/js/dz.ajax.js"></script>
     <script src="../assets/js/custom.js"></script>
+    <script>
+    // Home Page Appointment: Dynamic Department to Doctor Filtering
+    document.addEventListener('DOMContentLoaded', function () {
+        const homeSpeciality = document.getElementById('homeDzSpeciality');
+        const homeDoctor = document.getElementById('homeDzDoctor');
+
+        if (!homeSpeciality || !homeDoctor) return;
+
+        const homeDeptDoctors = {
+            "General Medicine & Diabetology": [
+                { name: "Dr. Halesha B.R.", role: "Senior Consultant Physician, Diabetologist & Intensivist" },
+                { name: "Dr. Harsha", role: "Senior Consultant Physician & Diabetologist" }
+            ],
+            "Neurology Services": [
+                { name: "Dr. Vathsala", role: "Consultant Neurologist" }
+            ],
+            "Paediatrics & Neonatology": [
+                { name: "Dr. Adarsh A.M.", role: "Consultant Pediatrician & Neonatologist" },
+                { name: "Dr. Prateeksha", role: "Pediatrician & Neonatologist" }
+            ],
+            "Gynaecology & Obstetrics": [
+                { name: "Dr. Sridhara S.K.", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon" },
+                { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist" }
+            ],
+            "In-Vitro Fertilisation (IVF)": [
+                { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist" },
+                { name: "Dr. Sridhara S.K.", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon" }
+            ],
+            "General & Laparoscopic Surgery": [
+                { name: "Dr. Ishwa Prasad G.D.", role: "Senior Consultant General & Laparoscopic Surgeon" },
+                { name: "Dr. Sridhara S.K.", role: "Senior Consultant Laparoscopic Surgeon" }
+            ],
+            "Physiotherapy & Rehabilitation": [
+                { name: "Dr. Shourya H.S.", role: "Consultant Physiotherapist" }
+            ],
+            "Orthopaedics & Joint Replacement": [
+                { name: "Dr. Ajith Kumar", role: "Senior Consultant Orthopaedic Surgeon" }
+            ],
+            "Plastic, Reconstructive & Cosmetic Surgery": [
+                { name: "Dr. Subramanya B.R.", role: "Plastic & Reconstructive Surgeon" }
+            ],
+            "Urology & Andrology Services": [
+                { name: "Dr. Yathish", role: "Consultant Urologist" }
+            ],
+            "ENT (Ear, Nose & Throat)": [
+                { name: "Dr. Satyanarayana R.", role: "Senior Consultant ENT Specialist" },
+            { name: "Dr. Rashmi H.D.", role: "Consultant Anaesthesiologist" },
+            { name: "Dr. Sachin T.", role: "Consultant Radiologist" }
+            ],
+            "24/7 Emergency & Critical Care": [
+                { name: "Dr. Halesha B.R.", role: "Senior Consultant Physician & Intensivist" },
+                { name: "Dr. Harsha", role: "Senior Consultant Physician & Diabetologist" },
+                { name: "Dr. Rashmi H.D.", role: "Consultant Anaesthesiologist & Critical Care" }
+            ],
+            "Anaesthesiology & Pain Management": [
+                { name: "Dr. Rashmi H.D.", role: "Consultant Anaesthesiologist" }
+            ],
+            "Radio-Diagnosis & Imaging": [
+                { name: "Dr. Sachin T.", role: "Consultant Radiologist" }
+            ]
+        };
+
+        const allHomeDoctors = [
+            { name: "Dr. Halesha B.R.", role: "Senior Consultant Physician, Diabetologist & Intensivist" },
+            { name: "Dr. Harsha", role: "Senior Consultant Physician & Diabetologist" },
+            { name: "Dr. Vathsala", role: "Consultant Neurologist" },
+            { name: "Dr. Adarsh A.M.", role: "Consultant Pediatrician & Neonatologist" },
+            { name: "Dr. Prateeksha", role: "Pediatrician & Neonatologist" },
+            { name: "Dr. Sridhara S.K.", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon" },
+            { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist" },
+            { name: "Dr. Ishwa Prasad G.D.", role: "Senior Consultant General & Laparoscopic Surgeon" },
+            { name: "Dr. Shourya H.S.", role: "Consultant Physiotherapist" },
+            { name: "Dr. Ajith Kumar", role: "Senior Consultant Orthopaedic Surgeon" },
+            { name: "Dr. Subramanya B.R.", role: "Plastic & Reconstructive Surgeon" },
+            { name: "Dr. Yathish", role: "Consultant Urologist" },
+            { name: "Dr. Satyanarayana R.", role: "Senior Consultant ENT Specialist" },
+            { name: "Dr. Rashmi H.D.", role: "Consultant Anaesthesiologist" },
+            { name: "Dr. Sachin T.", role: "Consultant Radiologist" }
+        ];
+
+        function populateHomeDoctors(selectedDept) {
+            homeDoctor.innerHTML = '';
+
+            const placeholder = document.createElement('option');
+            placeholder.value = '';
+            placeholder.className = 'text-dark';
+            placeholder.textContent = 'Choose Preferred Doctor (Optional)';
+            placeholder.disabled = true;
+            placeholder.selected = true;
+            homeDoctor.appendChild(placeholder);
+
+            const list = (selectedDept && homeDeptDoctors[selectedDept]) ? homeDeptDoctors[selectedDept] : allHomeDoctors;
+
+            list.forEach(doc => {
+                const opt = document.createElement('option');
+                opt.value = doc.name;
+                opt.className = 'text-dark';
+                opt.textContent = `${doc.name} (${doc.role})`;
+                homeDoctor.appendChild(opt);
+            });
+        }
+
+        homeSpeciality.addEventListener('change', function () {
+            populateHomeDoctors(this.value);
+        });
+    });
+    </script>
 </body>
 
 </html>

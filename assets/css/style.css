@@ -36893,7 +36893,7 @@ table {
 .overlay-secondary-light:before,
 .overlay-secondary-middle:before,
 .overlay-secondary-dark:before {
-    background: var(--bs-secondary);
+    background: linear-gradient(178deg, rgb(3 27 78) 35%, rgb(0 0 0) 100%);
 }
 
 .overlay-gradient-light:before,
@@ -67549,7 +67549,7 @@ ul.list-badge-check-box li::before {
     height: var(--dz-banner-height);
     vertical-align: middle;
     display: table-cell;
-    padding: 90px 0 90px 0;
+    padding: 90px 0 200px 0;
     text-align: center;
 }
 
