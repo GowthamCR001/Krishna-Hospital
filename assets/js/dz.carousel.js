@@ -1134,9 +1134,40 @@ const ClinicMasterCarousel = function() {
         }
     };
 
+    // handleKhHeroSwiper ==
+    const handleKhHeroSwiper = () => {
+        const khHeroEl = document.querySelector('.kh-hero-swiper');
+        if (!khHeroEl) return;
+
+        new Swiper('.kh-hero-swiper', {
+            loop: true,
+            speed: 750,
+            slidesPerView: 1,
+            spaceBetween: 30,
+            grabCursor: true,
+            keyboard: {
+                enabled: true,
+            },
+            autoplay: {
+                delay: 5500,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
+            },
+            pagination: {
+                el: '.kh-hero-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.kh-hero-next',
+                prevEl: '.kh-hero-prev',
+            },
+        });
+    };
+
     /* Function ============ */
     return {
         init: function() {
+            handleKhHeroSwiper();
             handleTestimonialSwiper1();
             handleTestimonialSwiper2();
             handleTestimonialSwiper3();
