@@ -93,7 +93,7 @@ function contactForm() {
             formMsgDiv.html(
                 '<div class="alert alert-danger py-2 px-3 rounded-3 shadow-sm border-0">' +
                 '<i class="feather icon-alert-circle me-2 text-danger"></i>' +
-                'Unable to submit at this moment. Please call us directly at <strong>08172 - 462618</strong>.' +
+                'Unable to submit at this moment. Please call us directly at <strong>081724 62618</strong>.' +
                 '</div>'
             ).show();
         });
