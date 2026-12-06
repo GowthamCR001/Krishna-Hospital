@@ -750,16 +750,13 @@
                                         <label class="form-label fw-semibold small text-secondary">Preferred Doctor <small class="text-muted">(Optional)</small></label>
                                         <select name="dzDoctor" id="dzDoctor" class="form-select bg-light border-0 py-2">
                                             <option value="" disabled selected>Choose Preferred Doctor</option>
-                                            <option value="Dr. Halesha B.R." data-dept="General Medicine &amp; Diabetology" data-timing="Mon - Sat | 4:00 PM Onwards">Dr. Halesha B.R. (Senior Consultant Physician, Diabetologist &amp; Intensivist)</option>
                                             <option value="Dr. Harsha" data-dept="General Medicine &amp; Diabetology" data-timing="Mon - Sat | 4:00 PM Onwards">Dr. Harsha (Senior Consultant Physician &amp; Diabetologist)</option>
                                             <option value="Dr. Vathsala" data-dept="Neurology Services" data-timing="Mon - Sat | Full Time (10:00 AM - 4:00 PM)">Dr. Vathsala (Consultant Neurologist)</option>
                                             <option value="Dr. Adarsh A.M." data-dept="Paediatrics &amp; Neonatology" data-timing="Mon - Sat | Full Time (10:00 AM - 4:00 PM)">Dr. Adarsh A.M. (Consultant Pediatrician &amp; Neonatologist)</option>
                                             <option value="Dr. Prateeksha" data-dept="Paediatrics &amp; Neonatology" data-timing="Mon - Sat | Full Time (10:00 AM - 4:00 PM)">Dr. Prateeksha (Pediatrician &amp; Neonatologist)</option>
-                                            <option value="Dr. Sridhara S.K." data-dept="Gynaecology &amp; Obstetrics" data-timing="Mon - Sat | 4:30 PM Onwards">Dr. Sridhara S.K. (Senior Consultant Obstetrician, Gynaecologist &amp; Laparoscopic Surgeon)</option>
                                             <option value="Dr. Impana" data-dept="Gynaecology &amp; Obstetrics" data-timing="Mon - Sat | Full Time (10:00 AM - 4:00 PM)">Dr. Impana (Consultant Obstetrician, Gynaecologist &amp; Infertility Specialist)</option>
                                             <option value="Dr. Ishwa Prasad G.D." data-dept="General &amp; Laparoscopic Surgery" data-timing="Mon - Sat | 4:00 PM Onwards">Dr. Ishwa Prasad G.D. (Senior Consultant General &amp; Laparoscopic Surgeon)</option>
                                             <option value="Dr. Shourya H.S." data-dept="Physiotherapy &amp; Rehabilitation" data-timing="Mon - Sat | Full Time (10:00 AM - 4:00 PM)">Dr. Shourya H.S. (Consultant Physiotherapist)</option>
-                                            <option value="Dr. Ajith Kumar" data-dept="Orthopaedics &amp; Joint Replacement" data-timing="Mon - Sat | 4:00 PM Onwards">Dr. Ajith Kumar (Senior Consultant Orthopaedic Surgeon)</option>
                                             <option value="Dr. Subramanya B.R." data-dept="Plastic, Reconstructive &amp; Cosmetic Surgery" data-timing="Mon - Sat | Full Time (10:00 AM - 4:00 PM)">Dr. Subramanya B.R. (Plastic &amp; Reconstructive Surgeon)</option>
                                             <option value="Dr. Yathish" data-dept="Urology &amp; Andrology Services" data-timing="Mon - Sat | Full Time (10:00 AM - 4:00 PM)">Dr. Yathish (Consultant Urologist)</option>
                                             <option value="Dr. Satyanarayana R." data-dept="ENT (Ear, Nose &amp; Throat)" data-timing="Mon - Sat | 4:00 PM Onwards">Dr. Satyanarayana R. (Senior Consultant ENT Specialist)</option>
@@ -1079,12 +1076,11 @@
 
         if (!specialitySelect || !doctorSelect) return;
 
-                // Comprehensive doctors data mapped by Department / Speciality (13 Doctors in user specified order)
+        // Comprehensive doctors data mapped by Department / Speciality (12 Doctors)
         const departmentDoctors = {
             "General Medicine & Diabetology": {
                 shortName: "General Medicine",
                 doctors: [
-                    { name: "Dr. Halesha B.R.", role: "Senior Consultant Physician, Diabetologist & Intensivist", timing: "Mon - Sat | 4:00 PM Onwards" },
                     { name: "Dr. Harsha", role: "Senior Consultant Physician & Diabetologist", timing: "Mon - Sat | 4:00 PM Onwards" }
                 ]
             },
@@ -1104,22 +1100,19 @@
             "Gynaecology & Obstetrics": {
                 shortName: "Gynaecology & Obstetrics",
                 doctors: [
-                    { name: "Dr. Sridhara S.K.", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon", timing: "Mon - Sat | 4:30 PM Onwards" },
                     { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" }
                 ]
             },
             "In-Vitro Fertilisation (IVF)": {
                 shortName: "IVF & Fertility",
                 doctors: [
-                    { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" },
-                    { name: "Dr. Sridhara S.K.", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon", timing: "Mon - Sat | 4:30 PM Onwards" }
+                    { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" }
                 ]
             },
             "General & Laparoscopic Surgery": {
                 shortName: "General & Laparoscopic Surgery",
                 doctors: [
-                    { name: "Dr. Ishwa Prasad G.D.", role: "Senior Consultant General & Laparoscopic Surgeon", timing: "Mon - Sat | 4:00 PM Onwards" },
-                    { name: "Dr. Sridhara S.K.", role: "Senior Consultant Laparoscopic Surgeon", timing: "Mon - Sat | 4:30 PM Onwards" }
+                    { name: "Dr. Ishwa Prasad G.D.", role: "Senior Consultant General & Laparoscopic Surgeon", timing: "Mon - Sat | 4:00 PM Onwards" }
                 ]
             },
             "Physiotherapy & Rehabilitation": {
@@ -1130,9 +1123,7 @@
             },
             "Orthopaedics & Joint Replacement": {
                 shortName: "Orthopaedics & Joint Replacement",
-                doctors: [
-                    { name: "Dr. Ajith Kumar", role: "Senior Consultant Orthopaedic Surgeon", timing: "Mon - Sat | 4:00 PM Onwards" }
-                ]
+                doctors: []
             },
             "Plastic, Reconstructive & Cosmetic Surgery": {
                 shortName: "Plastic & Reconstructive Surgery",
@@ -1155,7 +1146,6 @@
             "24/7 Emergency & Critical Care": {
                 shortName: "Emergency & Critical Care",
                 doctors: [
-                    { name: "Dr. Halesha B.R.", role: "Senior Consultant Physician & Intensivist", timing: "24/7 On-Call / Emergency" },
                     { name: "Dr. Harsha", role: "Senior Consultant Physician & Diabetologist", timing: "24/7 On-Call / Emergency" },
                     { name: "Dr. Rashmi H.D.", role: "Consultant Anaesthesiologist & Critical Care", timing: "Mon - Sat | 4:30 PM Onwards" }
                 ]
@@ -1175,16 +1165,13 @@
         };
 
         const allDoctors = [
-            { name: "Dr. Halesha B.R.", dept: "General Medicine & Diabetology", role: "Senior Consultant Physician, Diabetologist & Intensivist", timing: "Mon - Sat | 4:00 PM Onwards" },
             { name: "Dr. Harsha", dept: "General Medicine & Diabetology", role: "Senior Consultant Physician & Diabetologist", timing: "Mon - Sat | 4:00 PM Onwards" },
             { name: "Dr. Vathsala", dept: "Neurology Services", role: "Consultant Neurologist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" },
             { name: "Dr. Adarsh A.M.", dept: "Paediatrics & Neonatology", role: "Consultant Pediatrician & Neonatologist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" },
             { name: "Dr. Prateeksha", dept: "Paediatrics & Neonatology", role: "Pediatrician & Neonatologist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" },
-            { name: "Dr. Sridhara S.K.", dept: "Gynaecology & Obstetrics", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon", timing: "Mon - Sat | 4:30 PM Onwards" },
             { name: "Dr. Impana", dept: "Gynaecology & Obstetrics", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" },
             { name: "Dr. Ishwa Prasad G.D.", dept: "General & Laparoscopic Surgery", role: "Senior Consultant General & Laparoscopic Surgeon", timing: "Mon - Sat | 4:00 PM Onwards" },
             { name: "Dr. Shourya H.S.", dept: "Physiotherapy & Rehabilitation", role: "Consultant Physiotherapist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" },
-            { name: "Dr. Ajith Kumar", dept: "Orthopaedics & Joint Replacement", role: "Senior Consultant Orthopaedic Surgeon", timing: "Mon - Sat | 4:00 PM Onwards" },
             { name: "Dr. Subramanya B.R.", dept: "Plastic, Reconstructive & Cosmetic Surgery", role: "Plastic & Reconstructive Surgeon", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" },
             { name: "Dr. Yathish", dept: "Urology & Andrology Services", role: "Consultant Urologist", timing: "Mon - Sat | Full Time (10:00 AM - 4:00 PM)" },
             { name: "Dr. Satyanarayana R.", dept: "ENT (Ear, Nose & Throat)", role: "Senior Consultant ENT Specialist", timing: "Mon - Sat | 4:00 PM Onwards" },
@@ -1198,6 +1185,15 @@
             if (selectedDept && departmentDoctors[selectedDept]) {
                 const deptData = departmentDoctors[selectedDept];
                 const docCount = deptData.doctors.length;
+
+                if (docCount === 0) {
+                    const opt = document.createElement('option');
+                    opt.value = '';
+                    opt.textContent = 'Assigned Department Consultant (OPD Desk)';
+                    opt.selected = true;
+                    doctorSelect.appendChild(opt);
+                    return;
+                }
 
                 // Add placeholder if there are multiple doctors or no preference specified
                 if (docCount > 1 || !preferredDoctorName) {

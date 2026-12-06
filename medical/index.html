@@ -1876,9 +1876,6 @@
                                                         style="padding-top: 24px; padding-bottom: 8px; height: 60px; cursor: pointer;">
                                                         <option value="" class="text-dark" disabled selected>Choose
                                                             Preferred Doctor (Optional)</option>
-                                                        <option value="Dr. Halesha B.R." class="text-dark">Dr. Halesha
-                                                            B.R. (Senior Consultant Physician, Diabetologist &amp;
-                                                            Intensivist)</option>
                                                         <option value="Dr. Harsha" class="text-dark">Dr. Harsha (Senior
                                                             Consultant Physician &amp; Diabetologist)</option>
                                                         <option value="Dr. Vathsala" class="text-dark">Dr. Vathsala
@@ -1887,9 +1884,6 @@
                                                             A.M. (Consultant Pediatrician &amp; Neonatologist)</option>
                                                         <option value="Dr. Prateeksha" class="text-dark">Dr. Prateeksha
                                                             (Pediatrician &amp; Neonatologist)</option>
-                                                        <option value="Dr. Sridhara S.K." class="text-dark">Dr. Sridhara
-                                                            S.K. (Senior Consultant Obstetrician, Gynaecologist &amp;
-                                                            Laparoscopic Surgeon)</option>
                                                         <option value="Dr. Impana" class="text-dark">Dr. Impana
                                                             (Consultant Obstetrician, Gynaecologist &amp; Infertility
                                                             Specialist)</option>
@@ -1898,8 +1892,6 @@
                                                             Laparoscopic Surgeon)</option>
                                                         <option value="Dr. Shourya H.S." class="text-dark">Dr. Shourya
                                                             H.S. (Consultant Physiotherapist)</option>
-                                                        <option value="Dr. Ajith Kumar" class="text-dark">Dr. Ajith
-                                                            Kumar (Senior Consultant Orthopaedic Surgeon)</option>
                                                         <option value="Dr. Subramanya B.R." class="text-dark">Dr.
                                                             Subramanya B.R. (Plastic &amp; Reconstructive Surgeon)
                                                         </option>
@@ -2543,7 +2535,6 @@
 
             const homeDeptDoctors = {
                 "General Medicine & Diabetology": [
-                    { name: "Dr. Halesha B.R.", role: "Senior Consultant Physician, Diabetologist & Intensivist" },
                     { name: "Dr. Harsha", role: "Senior Consultant Physician & Diabetologist" }
                 ],
                 "Neurology Services": [
@@ -2554,23 +2545,18 @@
                     { name: "Dr. Prateeksha", role: "Pediatrician & Neonatologist" }
                 ],
                 "Gynaecology & Obstetrics": [
-                    { name: "Dr. Sridhara S.K.", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon" },
                     { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist" }
                 ],
                 "In-Vitro Fertilisation (IVF)": [
-                    { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist" },
-                    { name: "Dr. Sridhara S.K.", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon" }
+                    { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist" }
                 ],
                 "General & Laparoscopic Surgery": [
-                    { name: "Dr. Ishwa Prasad G.D.", role: "Senior Consultant General & Laparoscopic Surgeon" },
-                    { name: "Dr. Sridhara S.K.", role: "Senior Consultant Laparoscopic Surgeon" }
+                    { name: "Dr. Ishwa Prasad G.D.", role: "Senior Consultant General & Laparoscopic Surgeon" }
                 ],
                 "Physiotherapy & Rehabilitation": [
                     { name: "Dr. Shourya H.S.", role: "Consultant Physiotherapist" }
                 ],
-                "Orthopaedics & Joint Replacement": [
-                    { name: "Dr. Ajith Kumar", role: "Senior Consultant Orthopaedic Surgeon" }
-                ],
+                "Orthopaedics & Joint Replacement": [],
                 "Plastic, Reconstructive & Cosmetic Surgery": [
                     { name: "Dr. Subramanya B.R.", role: "Plastic & Reconstructive Surgeon" }
                 ],
@@ -2578,12 +2564,9 @@
                     { name: "Dr. Yathish", role: "Consultant Urologist" }
                 ],
                 "ENT (Ear, Nose & Throat)": [
-                    { name: "Dr. Satyanarayana R.", role: "Senior Consultant ENT Specialist" },
-                    { name: "Dr. Rashmi H.D.", role: "Consultant Anaesthesiologist" },
-                    { name: "Dr. Sachin T.", role: "Consultant Radiologist" }
+                    { name: "Dr. Satyanarayana R.", role: "Senior Consultant ENT Specialist" }
                 ],
                 "24/7 Emergency & Critical Care": [
-                    { name: "Dr. Halesha B.R.", role: "Senior Consultant Physician & Intensivist" },
                     { name: "Dr. Harsha", role: "Senior Consultant Physician & Diabetologist" },
                     { name: "Dr. Rashmi H.D.", role: "Consultant Anaesthesiologist & Critical Care" }
                 ],
@@ -2596,16 +2579,13 @@
             };
 
             const allHomeDoctors = [
-                { name: "Dr. Halesha B.R.", role: "Senior Consultant Physician, Diabetologist & Intensivist" },
                 { name: "Dr. Harsha", role: "Senior Consultant Physician & Diabetologist" },
                 { name: "Dr. Vathsala", role: "Consultant Neurologist" },
                 { name: "Dr. Adarsh A.M.", role: "Consultant Pediatrician & Neonatologist" },
                 { name: "Dr. Prateeksha", role: "Pediatrician & Neonatologist" },
-                { name: "Dr. Sridhara S.K.", role: "Senior Consultant Obstetrician, Gynaecologist & Laparoscopic Surgeon" },
                 { name: "Dr. Impana", role: "Consultant Obstetrician, Gynaecologist & Infertility Specialist" },
                 { name: "Dr. Ishwa Prasad G.D.", role: "Senior Consultant General & Laparoscopic Surgeon" },
                 { name: "Dr. Shourya H.S.", role: "Consultant Physiotherapist" },
-                { name: "Dr. Ajith Kumar", role: "Senior Consultant Orthopaedic Surgeon" },
                 { name: "Dr. Subramanya B.R.", role: "Plastic & Reconstructive Surgeon" },
                 { name: "Dr. Yathish", role: "Consultant Urologist" },
                 { name: "Dr. Satyanarayana R.", role: "Senior Consultant ENT Specialist" },
@@ -2616,6 +2596,18 @@
             function populateHomeDoctors(selectedDept) {
                 homeDoctor.innerHTML = '';
 
+                const list = (selectedDept && homeDeptDoctors[selectedDept] !== undefined) ? homeDeptDoctors[selectedDept] : allHomeDoctors;
+
+                if (list.length === 0) {
+                    const fallbackOpt = document.createElement('option');
+                    fallbackOpt.value = '';
+                    fallbackOpt.className = 'text-dark';
+                    fallbackOpt.textContent = 'Assigned Department Consultant (OPD Desk)';
+                    fallbackOpt.selected = true;
+                    homeDoctor.appendChild(fallbackOpt);
+                    return;
+                }
+
                 const placeholder = document.createElement('option');
                 placeholder.value = '';
                 placeholder.className = 'text-dark';
@@ -2623,8 +2615,6 @@
                 placeholder.disabled = true;
                 placeholder.selected = true;
                 homeDoctor.appendChild(placeholder);
-
-                const list = (selectedDept && homeDeptDoctors[selectedDept]) ? homeDeptDoctors[selectedDept] : allHomeDoctors;
 
                 list.forEach(doc => {
                     const opt = document.createElement('option');
